@@ -1,0 +1,6 @@
+# Keep private plaintext app source & passcode ONLY on this Mac (never push to public repo)
+src/
+.env
+.env.*
+.DS_Store
+node_modules/

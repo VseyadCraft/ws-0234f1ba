@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C17"/>
+      <stop offset="55%" stop-color="#0A1428"/>
+      <stop offset="100%" stop-color="#050810"/>
+    </linearGradient>
+    <radialGradient id="glowBlue1" cx="78%" cy="18%" r="62%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#0A84FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan2" cx="22%" cy="84%" r="58%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#1D4ED8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassTile" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="48%" stop-color="#93C5FD" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0.20"/>
+    </linearGradient>
+    <linearGradient id="rimStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#93C5FD" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="sparkGrad" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <filter id="glassShadow" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="sparkGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#0A84FF" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <!-- Full-bleed opaque dark obsidian canvas -->
+  <rect width="512" height="512" fill="url(#bgBase)"/>
+  <rect width="512" height="512" fill="url(#glowBlue1)"/>
+  <rect width="512" height="512" fill="url(#glowCyan2)"/>
+
+  <!-- Frosted Liquid Glass Squircle Tile -->
+  <g filter="url(#glassShadow)">
+    <rect x="86" y="86" width="340" height="340" rx="84" fill="url(#glassTile)" stroke="url(#rimStroke)" stroke-width="3.5"/>
+    <path d="M126 98 H386" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+  </g>
+
+  <!-- Luminous AI Studio Sparkle Emblem -->
+  <g filter="url(#sparkGlow)">
+    <path d="M236 144 L261 209 L326 234 L261 259 L236 324 L211 259 L146 234 L211 209 Z" fill="url(#sparkGrad)"/>
+    <path d="M334 282 L347 315 L380 328 L347 341 L334 374 L321 341 L288 328 L321 315 Z" fill="#FFFFFF" opacity="0.92"/>
+    <circle cx="170" cy="336" r="10" fill="#7DD3FC" opacity="0.88"/>
+  </g>
+</svg>
